@@ -1,1 +1,13 @@
 /* Add CSS Styling */
+* {
+    font-size: 28px;
+}
+
+.uno {
+    background-color: black;
+    color: antiquewhite;
+}
+
+.dos {
+    background-color: rgb(248, 179, 4);
+}
