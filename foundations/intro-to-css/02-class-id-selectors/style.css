@@ -1,1 +1,20 @@
-/* Add CSS Styling */
+p {
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   background-color: rgb(255,182,203);
+}/* Add CSS Styling */
+
+#uno {
+    color: blue;
+    font-size: 36px;
+
+}
+
+.odd2 {
+    font-size: 24px;
+}
+
+#dos {
+    background-color: rgb(144,238,144);
+    font-size: 24px;
+}
+
