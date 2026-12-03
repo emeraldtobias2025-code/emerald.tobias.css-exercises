@@ -1,18 +1,41 @@
 body {
+  width: 1000px;
+  max-height: 700px;
   background: gray;
   font-family: sans-serif;
+  font-weight: bold;
+  font-size: 16px;
+  display: inline;
+  margin: 16px auto;
+  border: 16px
 }
 
-.card {
+.card, 
+.title,
+.content,
+.button-container {
   width: 400px;
   background: white;
   margin: 16px auto;
+  padding: 12px
+  
 }
 
 .title,
 .content,
 .button-container {
   background: dodgerblue;
+  border-color: white;
+  width:350px
+}
+
+.button-container,
+button {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1px;
 }
 
 button {
